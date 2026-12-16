@@ -1,0 +1,135 @@
+/* My Events only */
+.tabs {
+  display: flex;
+  gap: 28px;
+  padding: 0 24px;
+  border-bottom: 1px solid #eef1f5;
+}
+.tab {
+  background: none;
+  border: 0;
+  padding: 20px 0 16px;
+  font: 500 0.95rem var(--sans);
+  color: var(--slate);
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+}
+.tab.on {
+  color: var(--navy);
+  font-weight: 700;
+  border-color: var(--gold);
+}
+.tab span {
+  background: var(--bg);
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-left: 6px;
+}
+.filters {
+  display: flex;
+  gap: 16px;
+  padding: 20px 24px;
+  flex-wrap: wrap;
+}
+.filters input {
+  flex: 1;
+  min-width: 220px;
+}
+.filters select {
+  width: 180px;
+}
+.ev-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 24px 0;
+}
+.ev-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 14px rgba(16, 42, 67, 0.07);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+.ev-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+.ref {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--slate);
+}
+.ev-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 6px;
+}
+.meta {
+  color: var(--slate);
+  font-size: 0.85rem;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eef1f5;
+}
+.level {
+  margin: 16px 0 22px;
+  flex: 1;
+}
+.level small {
+  display: block;
+  color: var(--gold);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  font-size: 0.82rem;
+  color: var(--slate);
+}
+.pager div {
+  display: flex;
+  gap: 8px;
+}
+.pager button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #dde3ea;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+.pager button.on {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+}
+.empty {
+  text-align: center;
+  border: 2px dashed #d9e0e8;
+  border-radius: 8px;
+  padding: 56px 20px;
+  margin-top: 24px;
+}
+.empty h3 {
+  font-size: 1.5rem;
+  margin: 12px 0 6px;
+}
+.empty p {
+  color: var(--slate);
+  margin-bottom: 20px;
+}
+@media (max-width: 800px) {
+  .ev-grid {
+    grid-template-columns: 1fr;
+  }
+}

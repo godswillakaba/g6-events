@@ -1,0 +1,177 @@
+@media screen and (min-width: 768px) {
+    /* HEADER */
+    header {
+        min-height: 750px;
+        min-height: 600px;
+        background-position: center;
+        background-size: cover;
+    }
+
+    /* NAVIGATION */
+    .navbar {
+        padding: 20px 8%;
+    }
+
+    .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .nav-links.show {
+        position: static;
+        flex-direction: row;
+        width: auto;
+        padding: 0;
+        background: none;
+    }
+
+    .menu-btn {
+        display: none;
+    }
+
+    /* HERO SECTION */
+    .hero-message {
+        margin-bottom: 5%;
+        padding: 20px 8%;
+    }
+
+    .hero-message span {
+        font-size: 48px;
+    }
+
+    .hero-message p {
+        font-size: 17px;
+        max-width: 600px;
+        text-align: left;
+        margin-left: 1.5%;
+        margin-right: auto;
+    }
+
+    .hero-cta a {
+        padding: 15px 28px;
+        font-size: 15px;
+      
+    }
+
+    .hero-cta {
+    justify-content: flex-start;
+    }
+
+    /* SERVICES */
+    .services {
+        padding: 30px 5%;
+    }
+
+    .service-container {
+        gap: 30px;
+    }
+
+    .service-card {
+        width: calc(50% - 30px);
+    }
+
+    /* PACKAGES */
+    .packages {
+        padding: 30px 5%;
+    }
+
+    .package-container {
+        gap: 30px;
+    }
+
+    .package-card {
+        flex: 1;
+    }
+
+    /* ABOUT */
+    .about {
+        padding: 80px 10%;
+    }
+
+    .about-content {
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .about .section-heading h2 {
+        font-size: 38px;
+    }
+
+    /* FOOTER */
+    footer {
+        padding: 55px 8% 25px;
+    }
+
+    .footer-brand h2 {
+        font-size: 30px;
+    }
+
+
+    /* SERVICES PAGE - LARGE SCREENS */
+
+    .service-hero {
+        padding: 100px 8%;
+    }
+
+    .service-hero h1 {
+        font-size: 48px;
+    }
+
+    .service-hero p {
+        font-size: 14px;
+    }
+
+    .service-hero span {
+        font-size: 16px;
+    }
+
+    /* SERVICES SECTION */
+    .services,
+    .packages {
+        padding: 60px 7%;
+    }
+
+    .service-container,
+    .package-container {
+        gap: 30px;
+    }
+
+    /* SERVICE CARDS */
+    .service-card {
+        width: calc(50% - 30px);
+        max-width: 420px;
+    }
+
+    .service-card img {
+        height: 230px;
+    }
+
+    .service-card-content {
+        padding: 25px;
+    }
+
+    /* PACKAGE CARDS */
+    .package-card {
+        flex: 1;
+        max-width: 360px;
+        padding: 35px 25px;
+    }
+
+    /* BOOKING CTA */
+    .booking-cta {
+        padding: 80px 10%;
+    }
+
+    .booking-cta h2 {
+        font-size: 36px;
+    }
+
+    .booking-cta p {
+        font-size: 16px;
+    }
+
+
+}
+
+

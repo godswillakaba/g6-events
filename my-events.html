@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/portal.css" />
+    <link rel="stylesheet" href="styles/my-events.css" />
+    <title>My Events | G6 Events</title>
+  </head>
+  <body class="portal" data-page="events" data-title="My Events">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="content">
+        <div class="page-head">
+          <div>
+            <h1>My Events</h1>
+            <p>All of your event bookings and requests in one place.</p>
+          </div>
+          <a class="btn btn-gold" href="book-event.html">+ Book an event</a>
+        </div>
+        <section class="panel">
+          <div class="tabs">
+            <button class="tab on" data-tab="all">
+              All <span id="c-all">0</span></button
+            ><button class="tab" data-tab="upcoming">
+              Upcoming <span id="c-upcoming">0</span></button
+            ><button class="tab" data-tab="past">
+              Past <span id="c-past">0</span>
+            </button>
+          </div>
+          <div class="filters">
+            <input
+              id="search"
+              type="search"
+              placeholder="Search by reference, event name or type"
+              aria-label="Search events"
+            /><select id="status" aria-label="Status"></select>
+          </div>
+        </section>
+        <div class="ev-grid" id="grid"></div>
+        <section class="panel" id="pager-box">
+          <div class="pager">
+            <span id="showing"></span>
+            <div id="pager"></div>
+          </div>
+        </section>
+        <section class="empty" id="empty" hidden>
+          <h3>No bookings yet</h3>
+          <p>
+            When you book an event, your requests, quotations and confirmed
+            events will appear here.
+          </p>
+          <a class="btn btn-navy" href="book-event.html"
+            >Book your first event</a
+          >
+        </section>
+      </main>
+      <p class="portal-foot">
+        © 2025 G6 Events Management. Your luxury event partner.
+      </p>
+    </div>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/portal.js"></script>
+  </body>
+</html>

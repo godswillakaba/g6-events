@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/login.css" />
+    <title>Sign In | G6 Events</title>
+  </head>
+  <body class="login">
+    <section class="login-art">
+      <a class="logo" href="index.html">G<span>6</span> EVENTS</a>
+      <h1>Welcome back to G6</h1>
+      <p>
+        Manage your event experiences, track quotations and payments, and stay
+        connected with our planning team from one secure place.
+      </p>
+      <ul>
+        <li><span>&#9638;</span>Track your events</li>
+        <li><span>&#10064;</span>Review quotations</li>
+        <li><span>&#9670;</span>Secure payments</li>
+      </ul>
+    </section>
+    <section class="login-side">
+      <a class="back" href="index.html">&larr; Back to G6 Events</a>
+      <div class="login-box">
+        <span class="eyebrow">Sign in</span>
+        <h2>Sign in to your account</h2>
+        <div class="roles" role="tablist">
+          <button type="button" class="role active" data-role="client">
+            Client login</button
+          ><button type="button" class="role" data-role="employee">
+            Employee login
+          </button>
+        </div>
+        <p class="demo">
+          Demo client: <b>ama.mensah@example.com</b> / <b>G6demo@123</b>
+        </p>
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label for="email">Email address</label
+            ><input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="email@example.com"
+              autocomplete="username"
+            />
+            <p class="error"></p>
+          </div>
+          <div class="field">
+            <label for="password">Password</label
+            ><input
+              id="password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+            />
+            <p class="error"></p>
+          </div>
+          <div class="opts">
+            <label><input type="checkbox" name="remember" /> Remember me</label
+            ><a href="#" id="forgot">Forgot password?</a>
+          </div>
+          <button class="btn btn-navy btn-block">Sign in</button>
+          <p class="form-status" role="status"></p>
+        </form>
+        <p class="new">New to G6? <a href="register.html">Create account</a></p>
+      </div>
+    </section>
+    <script src="scripts/login.js"></script>
+  </body>
+</html>

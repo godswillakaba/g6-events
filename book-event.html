@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/portal.css" />
+    <link rel="stylesheet" href="styles/book-event.css" />
+    <title>Book an Event | G6 Events</title>
+  </head>
+  <body class="portal" data-page="book" data-title="Book an Event">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="content">
+        <div class="book-grid">
+          <div>
+            <div class="page-head">
+              <div>
+                <h1>Let's plan your event</h1>
+                <p>
+                  Tell us about your celebration and we will prepare a tailored
+                  quotation.
+                </p>
+              </div>
+            </div>
+            <div class="selection-bar" id="selection" hidden></div>
+            <div class="steps-bar">
+              <span id="progress-text">0 of 5 sections complete</span>
+              <ol id="steps">
+                <li>Info</li>
+                <li>Location</li>
+                <li>Services</li>
+                <li>Requirements</li>
+                <li>Contact</li>
+              </ol>
+            </div>
+            <div class="progress"><div id="bar" style="width: 0"></div></div>
+            <form id="booking-form" novalidate>
+              <section class="form-card">
+                <h2><span>1</span>Event information</h2>
+                <p class="sub">General details about the occasion.</p>
+                <div class="field">
+                  <label for="evname">Event name</label
+                  ><input
+                    id="evname"
+                    name="evname"
+                    placeholder="e.g. Mensah-Owusu Wedding"
+                  />
+                  <p class="error"></p>
+                </div>
+                <div class="row">
+                  <div class="field">
+                    <label for="evtype">Event type</label
+                    ><select id="evtype" name="evtype"></select>
+                    <p class="error"></p>
+                  </div>
+                  <div class="field">
+                    <label for="date">Event date</label
+                    ><input id="date" name="date" type="date" />
+                    <p class="error"></p>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="guests">Expected number of guests</label
+                  ><input
+                    id="guests"
+                    name="guests"
+                    type="number"
+                    min="1"
+                    placeholder="e.g. 200"
+                  />
+                  <p class="error"></p>
+                </div>
+              </section>
+              <section class="form-card">
+                <h2><span>2</span>Event location</h2>
+                <p class="sub">Where the magic happens.</p>
+                <div class="field">
+                  <label for="venue">Venue or location name</label
+                  ><input
+                    id="venue"
+                    name="venue"
+                    placeholder="e.g. Kempinski Hotel"
+                  />
+                  <p class="error"></p>
+                </div>
+                <div class="field">
+                  <label for="city">City</label
+                  ><select id="city" name="city">
+                    <option value="">Select a city</option>
+                    <option>Accra</option>
+                    <option>Kumasi</option>
+                    <option>Takoradi</option>
+                    <option>Tamale</option>
+                    <option>Other</option>
+                  </select>
+                  <p class="error"></p>
+                </div>
+                <div class="field">
+                  <label for="details">Additional location details</label
+                  ><textarea
+                    id="details"
+                    name="details"
+                    placeholder="Directions, parking, access notes"
+                  ></textarea>
+                </div>
+              </section>
+              <section class="form-card">
+                <h2><span>3</span>Service selection</h2>
+                <p class="sub">Customise your event experience.</p>
+                <label>Choose services</label>
+                <div class="choices" id="svc-grid"></div>
+                <label>Select a package</label>
+                <div class="choices pkgs" id="pkg-grid"></div>
+                <p class="error" id="svc-error"></p>
+              </section>
+              <section class="form-card">
+                <h2><span>4</span>Special requirements</h2>
+                <p class="sub">Help us understand your vision.</p>
+                <div class="field">
+                  <label for="evdesc"
+                    >Event description &amp; requests
+                    <span class="count" id="count">0 / 1000</span></label
+                  ><textarea
+                    id="evdesc"
+                    name="evdesc"
+                    maxlength="1000"
+                    placeholder="Share any specific details, themes, or additional requests..."
+                  ></textarea>
+                </div>
+                <div class="field">
+                  <label for="budget">Budget range</label
+                  ><select id="budget" name="budget">
+                    <option>Under GH₵ 10,000</option>
+                    <option selected>GH₵ 10,000 – 25,000</option>
+                    <option>GH₵ 25,000 – 50,000</option>
+                    <option>Above GH₵ 50,000</option>
+                  </select>
+                </div>
+              </section>
+              <section class="form-card">
+                <h2><span>5</span>Contact information</h2>
+                <p class="sub">How we can reach you.</p>
+                <div class="row">
+                  <div class="field">
+                    <label for="cname">Client name</label
+                    ><input id="cname" name="cname" />
+                    <p class="error"></p>
+                  </div>
+                  <div class="field">
+                    <label for="cemail">Email address</label
+                    ><input id="cemail" name="cemail" type="email" />
+                    <p class="error"></p>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="cphone">Phone number</label
+                  ><input
+                    id="cphone"
+                    name="cphone"
+                    type="tel"
+                    placeholder="+233 20 123 4567"
+                  />
+                  <p class="error"></p>
+                </div>
+              </section>
+              <p class="notice">
+                <b>Important notice:</b> Submitting a booking request does not
+                automatically confirm your event. G6 will review your
+                requirements and may issue a quotation. You will be notified
+                once your request has been reviewed.
+              </p>
+              <div class="actions">
+                <button type="button" class="btn btn-outline" id="draft">
+                  Save as draft</button
+                ><button class="btn btn-navy">Submit booking request</button>
+              </div>
+            </form>
+          </div>
+          <aside class="summary">
+            <div class="sum-card">
+              <h2>Booking summary</h2>
+              <small>Event</small>
+              <div id="s-event">Not yet specified</div>
+              <small>Services</small>
+              <div id="s-svc">None selected</div>
+              <small>Package selection</small>
+              <div id="s-pkg">Custom</div>
+              <div class="sum-total">
+                <span>ESTIMATED TOTAL</span><b id="s-total">GH₵ 0</b>
+              </div>
+              <span class="draft-tag">DRAFT — PENDING REVIEW</span>
+            </div>
+            <div class="help">
+              <b>NEED ASSISTANCE?</b>
+              <p style="margin: 6px 0 12px">
+                Our event coordinators can help you customise your request.
+              </p>
+              <a href="contact.html">Contact support</a>
+            </div>
+          </aside>
+        </div>
+      </main>
+      <p class="portal-foot">
+        © 2025 G6 Events Management. Your luxury event partner.
+      </p>
+    </div>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/portal.js"></script>
+  </body>
+</html>

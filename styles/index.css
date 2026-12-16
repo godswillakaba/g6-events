@@ -1,0 +1,133 @@
+/* Home page only */
+.hero {
+  min-height: 560px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: #fff;
+  padding: 80px 0;
+  background:
+    linear-gradient(rgba(16, 42, 67, 0.78), rgba(16, 42, 67, 0.88)),
+    url(../images/hero.jpg) center/cover,
+    radial-gradient(circle at 30% 20%, #2c5a7d, #102a43);
+}
+.hero h1 {
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.hero p {
+  max-width: 520px;
+  margin: 18px auto 30px;
+  color: #dbe4ee;
+}
+.hero .btns {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 64px;
+  align-items: center;
+}
+.about-img {
+  height: 420px;
+  border-radius: 6px;
+  box-shadow: 0 18px 40px rgba(16, 42, 67, 0.2);
+  outline: 3px solid var(--gold);
+  outline-offset: 12px;
+  background:
+    url(../images/about.jpg) center/cover,
+    linear-gradient(160deg, #8a6d3b, #2b1d12);
+}
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+.about p {
+  color: var(--slate);
+  margin-bottom: 14px;
+}
+.link-gold {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--gold);
+}
+.center {
+  text-align: center;
+  margin-top: 36px;
+}
+.why {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  text-align: center;
+}
+.why .ring {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 14px;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+}
+.why h3 {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+.why p {
+  color: #c3d0de;
+  font-size: 0.85rem;
+}
+.contact-box {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 18px 44px rgba(16, 42, 67, 0.18);
+}
+.contact-info {
+  background: var(--navy);
+  color: #fff;
+  padding: 40px;
+}
+.contact-info h2 {
+  margin-bottom: 10px;
+}
+.contact-info p {
+  color: #c3d0de;
+  margin-bottom: 14px;
+  font-size: 0.9rem;
+}
+.contact-info b {
+  color: var(--gold);
+  display: block;
+}
+.contact-form {
+  background: #fff;
+  padding: 40px;
+}
+@media (max-width: 900px) {
+  .about,
+  .contact-box {
+    grid-template-columns: 1fr;
+  }
+  .why {
+    grid-template-columns: 1fr 1fr;
+  }
+  .about-img {
+    height: 300px;
+  }
+}
+@media (max-width: 600px) {
+  .why {
+    grid-template-columns: 1fr;
+  }
+}

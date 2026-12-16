@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/register.css" />
+    <title>Create Your Account | G6 Events</title>
+  </head>
+  <body class="auth" data-page="register.html">
+    <div class="container">
+      <div class="auth-top">
+        <a class="logo" href="index.html">G<span>6</span> EVENTS</a
+        ><a href="index.html">&larr; Back to G6 Events</a>
+      </div>
+      <div class="auth-card">
+        <aside class="auth-side">
+          <span class="eyebrow">Client registration</span>
+          <h1>Create your G6 account</h1>
+          <p>
+            Join G6 Events to plan your celebrations with ease. One account to
+            book events, track quotations, manage payments and talk to your
+            planning team.
+          </p>
+          <ul>
+            <li>Request and track event bookings</li>
+            <li>Receive and approve quotations online</li>
+            <li>Secure payment history</li>
+            <li>Priority updates from your event coordinator</li>
+          </ul>
+          <p class="signin">
+            Already have an account? <a class="gold-link" href="#">Sign in</a>
+          </p>
+        </aside>
+        <form class="auth-form" data-form="register" novalidate>
+          <h2>Your details</h2>
+          <p>Please provide your contact information to set up your account.</p>
+          <div class="selection" id="selection" hidden></div>
+          <div class="row">
+            <div class="field">
+              <label for="first">First name</label
+              ><input
+                id="first"
+                name="first"
+                placeholder="John"
+                autocomplete="given-name"
+              />
+              <p class="error"></p>
+            </div>
+            <div class="field">
+              <label for="last">Last name</label
+              ><input
+                id="last"
+                name="last"
+                placeholder="Doe"
+                autocomplete="family-name"
+              />
+              <p class="error"></p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="username">Username</label
+              ><input
+                id="username"
+                name="username"
+                placeholder="johndoe"
+                autocomplete="username"
+              />
+              <p class="error"></p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label
+              ><input
+                id="phone"
+                name="phone"
+                type="tel"
+                placeholder="+233 24 000 0000"
+                autocomplete="tel"
+              />
+              <p class="error"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label
+            ><input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="john.doe@example.com"
+              autocomplete="email"
+            />
+            <p class="error"></p>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="password">Password</label
+              ><input
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="new-password"
+              />
+              <p class="hint">
+                At least 8 characters, including a number and a symbol.
+              </p>
+              <p class="error"></p>
+            </div>
+            <div class="field">
+              <label for="confirm">Confirm password</label
+              ><input
+                id="confirm"
+                name="confirm"
+                type="password"
+                autocomplete="new-password"
+              />
+              <p class="error"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label
+              class="terms"
+              style="
+                text-transform: none;
+                letter-spacing: 0;
+                font-size: 0.88rem;
+                color: inherit;
+              "
+              ><input type="checkbox" name="terms" /> I agree to the Terms and
+              Conditions and Privacy Policy</label
+            >
+            <p class="error"></p>
+          </div>
+          <button class="btn btn-navy btn-block">Create account</button>
+          <p class="form-status" role="status"></p>
+          <p class="already">
+            Already registered? <a class="gold-link" href="#">Sign in</a>
+          </p>
+        </form>
+      </div>
+      <p class="auth-foot">
+        © 2025 G6 Events Management. Your details are encrypted and never
+        shared.
+      </p>
+    </div>
+    <script src="scripts/main.js"></script>
+  </body>
+</html>

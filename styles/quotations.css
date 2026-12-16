@@ -1,0 +1,204 @@
+/* Quotations only */
+.toolbar {
+  display: flex;
+  gap: 14px;
+  padding: 20px 24px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.toolbar input {
+  width: 260px;
+}
+.toolbar select {
+  width: 170px;
+}
+.table-wrap {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  min-width: 780px;
+}
+th {
+  background: var(--bg);
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+td {
+  padding: 16px;
+  border-top: 1px solid #eef1f5;
+}
+tr.sel td {
+  background: #fbf8ec;
+}
+.num {
+  text-align: right;
+  font-weight: 700;
+}
+td.acts {
+  text-align: right;
+  white-space: nowrap;
+}
+.link {
+  background: none;
+  border: 0;
+  font: 700 0.82rem var(--sans);
+  color: var(--navy);
+  cursor: pointer;
+  margin-right: 10px;
+}
+.mini {
+  padding: 7px 14px;
+  font-size: 0.72rem;
+}
+.detail {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 24px;
+  margin-top: 24px;
+  align-items: start;
+}
+.q-head {
+  padding: 28px 32px;
+  border-bottom: 1px solid #eef1f5;
+}
+.q-head h2 {
+  font-size: 1.5rem;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.q-head h3 {
+  font-size: 1.6rem;
+  margin: 8px 0 12px;
+}
+.q-head p {
+  color: var(--slate);
+  font-size: 0.88rem;
+}
+.q-head b {
+  color: var(--navy);
+  margin-right: 20px;
+}
+.items {
+  padding: 8px 32px;
+}
+.items table {
+  min-width: 0;
+}
+.items th {
+  background: none;
+  padding-left: 0;
+}
+.items td {
+  padding: 16px 0;
+  vertical-align: top;
+}
+.items td small {
+  display: block;
+  color: var(--slate);
+}
+.items .r {
+  text-align: right;
+  white-space: nowrap;
+}
+.totals {
+  padding: 8px 32px 24px;
+  display: grid;
+  justify-content: end;
+  gap: 8px;
+  color: var(--slate);
+}
+.totals div {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+.totals .grand {
+  background: #fbf8ec;
+  padding: 14px 16px;
+  font-size: 1.1rem;
+  color: var(--navy);
+  font-weight: 700;
+  border-radius: 6px;
+}
+.grand b {
+  color: var(--gold);
+  font-size: 1.3rem;
+}
+.q-foot {
+  background: var(--bg);
+  padding: 24px 32px;
+  display: flex;
+  gap: 16px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+.side-card {
+  padding: 28px;
+}
+.side-card h2 {
+  font-size: 1.1rem;
+  margin-bottom: 18px;
+}
+.side-card small {
+  color: var(--slate);
+  font-weight: 600;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.deposit {
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 4px 0 18px;
+}
+.bank {
+  background: var(--bg);
+  padding: 16px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+}
+.bank small {
+  display: block;
+  margin-top: 8px;
+}
+.bank small:first-child {
+  margin: 0;
+}
+.terms-note {
+  font-size: 0.8rem;
+  color: var(--slate);
+}
+.terms-note b {
+  color: var(--navy);
+}
+.adjust {
+  background: var(--navy);
+  color: #fff;
+  border-radius: 8px;
+  padding: 28px;
+  margin-top: 24px;
+}
+.adjust h3 {
+  font-family: var(--sans);
+  margin-bottom: 10px;
+}
+.adjust p {
+  color: #c3d0de;
+  font-size: 0.88rem;
+  margin-bottom: 18px;
+}
+@media (max-width: 1000px) {
+  .detail {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/index.css" />
+    <title>G6 Events | Excellence in Every Occasion</title>
+  </head>
+  <body data-page="index.html">
+    <header id="site-header"></header>
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Exceptional events.<br />Timeless memories.</h1>
+          <div class="rule"></div>
+          <p>
+            Where creativity meets excellence, and every moment becomes
+            unforgettable. We curate bespoke experiences tailored to your
+            dreams.
+          </p>
+          <div class="btns">
+            <a class="btn btn-gold" href="services.html">Book your event</a
+            ><a class="btn btn-light" href="services.html"
+              >Explore our services</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container about">
+          <div
+            class="about-img"
+            role="img"
+            aria-label="G6 planner arranging a table"
+          ></div>
+          <div>
+            <span class="eyebrow">About G6 Events</span>
+            <h2>Crafting excellence in every detail</h2>
+            <p>
+              At G6 Events, we believe that every gathering is an opportunity to
+              tell a story. With years of experience managing high-profile
+              events across West Africa, we have mastered the art of blending
+              sophisticated luxury with flawless execution.
+            </p>
+            <p>
+              Whether you are hosting an intimate private party or a grand
+              corporate gala, your vision is realised beyond expectations.
+            </p>
+            <a class="link-gold" href="about.html">Learn more</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">What we do</span>
+            <h2>Our services</h2>
+          </div>
+          <div class="grid-3" data-render="services" data-view="preview"></div>
+          <div class="center">
+            <a class="btn btn-outline" href="services.html"
+              >View all services</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Our packages</h2>
+            <p>Choose a planning tier that fits your event and budget.</p>
+          </div>
+          <div
+            class="grid-3 packages"
+            data-render="packages"
+            data-view="preview"
+          ></div>
+          <p class="note">
+            Prices are starting rates and depend on the scope of your event.
+          </p>
+        </div>
+      </section>
+
+      <section class="section dark">
+        <div class="container">
+          <div class="section-head"><h2>Why choose G6</h2></div>
+          <div class="why">
+            <div>
+              <div class="ring">&#9670;</div>
+              <h3>Professional planning</h3>
+              <p>A systematic approach that keeps every timeline on track.</p>
+            </div>
+            <div>
+              <div class="ring">&#9670;</div>
+              <h3>Attention to detail</h3>
+              <p>
+                We obsess over the small things so the big picture is perfect.
+              </p>
+            </div>
+            <div>
+              <div class="ring">&#9670;</div>
+              <h3>Creative experiences</h3>
+              <p>Unique concepts that bring your personal story to life.</p>
+            </div>
+            <div>
+              <div class="ring">&#9670;</div>
+              <h3>Reliable coordination</h3>
+              <p>A dependable team that handles the unexpected smoothly.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container contact-box">
+          <div class="contact-info">
+            <h2>Get in touch</h2>
+            <p>
+              Have a vision for an event? Let's discuss how we can make it a
+              reality.
+            </p>
+            <p><b>Address</b>Osu Oxford Street, Accra, Ghana</p>
+            <p><b>Phone</b>+233 24 000 0000</p>
+            <p><b>Email</b>hello@g6events.com</p>
+            <p><b>Opening hours</b>Mon–Sat, 8:00 AM – 6:00 PM</p>
+          </div>
+          <form class="contact-form" data-form="inquiry" novalidate>
+            <div class="row">
+              <div class="field">
+                <label for="n">Name</label
+                ><input id="n" name="name" placeholder="John Doe" />
+                <p class="error"></p>
+              </div>
+              <div class="field">
+                <label for="e">Email</label
+                ><input
+                  id="e"
+                  name="email"
+                  type="email"
+                  placeholder="john@example.com"
+                />
+                <p class="error"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="m">Message</label
+              ><textarea
+                id="m"
+                name="message"
+                placeholder="Tell us about your event vision..."
+              ></textarea>
+              <p class="error"></p>
+            </div>
+            <button class="btn btn-navy btn-block">Send inquiry</button>
+            <p class="form-status" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer id="site-footer"></footer>
+    <script src="scripts/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+/* Services page only */
+.catalogue-label {
+  margin-bottom: 24px;
+}
+.cta-center {
+  text-align: center;
+}
+.cta-center h2 {
+  font-size: 2.1rem;
+}
+.cta-center .btn {
+  margin-top: 24px;
+}
+.cta-center a.plain {
+  display: block;
+  margin-top: 16px;
+  color: #c3d0de;
+  font-size: 0.85rem;
+  text-decoration: underline;
+}

@@ -1,0 +1,91 @@
+/* Contact page only */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 32px;
+  align-items: start;
+}
+.panel {
+  background: #fff;
+  padding: 32px;
+  border-radius: 6px;
+  box-shadow: 0 2px 14px rgba(16, 42, 67, 0.08);
+}
+.panel + .panel {
+  margin-top: 24px;
+}
+.panel h2 {
+  font-size: 1.35rem;
+  margin-bottom: 20px;
+}
+.info li {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.info .ico {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--bg);
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+  flex: none;
+}
+.info small {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+.panel .socials a {
+  background: var(--navy);
+  border-radius: 6px;
+}
+.secure {
+  text-align: center;
+  color: var(--slate);
+  font-size: 0.75rem;
+  margin-top: 12px;
+}
+.map-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.map-head h2 {
+  font-size: 2rem;
+}
+.map {
+  height: 340px;
+  border-radius: 8px;
+  background:
+    repeating-linear-gradient(90deg, #eef1f5 0 100px, #f4f6f9 100px 101px),
+    #eef1f5;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 30px rgba(16, 42, 67, 0.12);
+}
+.pin {
+  background: var(--navy);
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 6px;
+  border: 1px solid var(--gold);
+  text-align: center;
+  font-family: var(--serif);
+}
+.pin small {
+  display: block;
+  color: var(--gold);
+  font: 600 0.65rem var(--sans);
+  letter-spacing: 0.12em;
+}
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

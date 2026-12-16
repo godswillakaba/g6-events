@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/portal.css" />
+    <link rel="stylesheet" href="styles/client-dashboard.css" />
+    <title>Dashboard | G6 Events</title>
+  </head>
+  <body class="portal" data-page="dashboard" data-title="Dashboard">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="main">
+      <header class="topbar" id="topbar"></header>
+      <main class="content">
+        <section class="welcome">
+          <h1 id="welcome-title"></h1>
+          <p id="welcome-text"></p>
+          <div class="btns">
+            <a class="btn btn-gold" href="book-event.html">Book an event</a
+            ><a class="btn btn-light" href="quotations.html">View quotations</a>
+          </div>
+        </section>
+        <section class="stats" id="stats"></section>
+        <div class="two-col">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>Upcoming events</h2>
+              <a class="view-all" href="my-events.html">View all</a>
+            </div>
+            <div id="upcoming"></div>
+          </section>
+          <section class="panel">
+            <div class="panel-head">
+              <h2>Quotations</h2>
+              <a class="view-all" href="quotations.html">View all</a>
+            </div>
+            <div id="quote-list"></div>
+          </section>
+        </div>
+        <div class="two-col">
+          <section class="panel">
+            <div class="panel-head"><h2>Recent booking activity</h2></div>
+            <div class="timeline" id="activity"></div>
+          </section>
+          <section class="panel">
+            <div class="panel-head"><h2>Recent payments</h2></div>
+            <div id="payments"></div>
+          </section>
+        </div>
+      </main>
+      <p class="portal-foot">
+        © 2025 G6 Events Management. Your luxury event partner.
+      </p>
+    </div>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/portal.js"></script>
+  </body>
+</html>
