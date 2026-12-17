@@ -65,9 +65,26 @@
   font-size: 0.85rem;
 }
 .gem {
-  color: var(--gold);
-  font-size: 1.6rem;
+  width: 46px;
+  height: 46px;
+  margin: 0 auto 10px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background: rgba(184, 146, 58, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
+.gem svg {
+  width: 22px;
+  height: 22px;
+  stroke: var(--gold);
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .steps {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
