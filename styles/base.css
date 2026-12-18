@@ -7,8 +7,8 @@
   --bg: #f5f7fa;
   --slate: #627d98;
   --red: #d64545;
-  --serif: "Playfair Display", Georgia, serif;
-  --sans: "Inter", system-ui, sans-serif;
+  --serif:'DM Sans',system-ui,sans-serif;
+  --sans:'DM Sans',system-ui,sans-serif
 }
 * {
   box-sizing: border-box;

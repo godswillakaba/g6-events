@@ -1,5 +1,5 @@
 /* My Events only */
-.tabs {
+/* .tabs {
   display: flex;
   gap: 28px;
   padding: 0 24px;
@@ -132,4 +132,631 @@
   .ev-grid {
     grid-template-columns: 1fr;
   }
+} */
+
+
+
+/* =================================
+   G6 EVENTS - MY EVENTS PAGE
+================================= */
+
+/* .tabs {
+  display: flex;
+  gap: 32px;
+  padding: 0 26px;
+  border-bottom: 1px solid #e8edf2;
+  overflow-x: auto;
 }
+
+.tab {
+  position: relative;
+  background: none;
+  border: 0;
+  padding: 22px 0 18px;
+  font: 500 0.9rem var(--sans);
+  color: var(--slate);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.tab:hover {
+  color: var(--navy);
+}
+
+.tab.on {
+  color: var(--navy);
+  font-weight: 700;
+  border-bottom: 3px solid var(--gold);
+}
+
+.tab span {
+  display: inline-block;
+  background: #f0f3f6;
+  color: var(--navy);
+  font-size: 0.72rem;
+  padding: 3px 9px;
+  border-radius: 20px;
+  margin-left: 7px;
+}
+
+/* Filters */
+
+/* .filters {
+  display: flex;
+  gap: 14px;
+  padding: 22px 26px;
+  flex-wrap: wrap;
+  background: #fff;
+}
+
+.filters input,
+.filters select {
+  min-height: 46px;
+  border: 1px solid #dce3ea;
+  border-radius: 7px;
+  background: #fff;
+  color: var(--navy);
+  font: 400 0.88rem var(--sans);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.filters input {
+  flex: 1;
+  min-width: 220px;
+  padding: 0 15px;
+}
+
+.filters select {
+  width: 190px;
+  padding: 0 12px;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.12);
+}
+
+/* Event Cards */
+
+/* .ev-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 26px 0;
+}
+
+.ev-card {
+  position: relative;
+  background: #fff;
+  border: 1px solid #e9edf2;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(16, 42, 67, 0.05);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ev-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 25px rgba(16, 42, 67, 0.09);
+}
+
+.ev-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.ref {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--slate);
+  overflow-wrap: anywhere;
+}
+
+.ev-card h3 {
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 9px;
+}
+
+.meta {
+  color: var(--slate);
+  font-size: 0.84rem;
+  line-height: 1.8;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.level {
+  margin: 20px 0 22px;
+  flex: 1;
+}
+
+.level small {
+  display: block;
+  color: #a17c13;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 7px;
+}
+
+/* Pagination */
+
+/* .pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 24px;
+  font-size: 0.82rem;
+  color: var(--slate);
+}
+
+.pager div {
+  display: flex;
+  gap: 8px;
+}
+
+.pager button {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #dde3ea;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--navy);
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.pager button:hover {
+  border-color: var(--gold);
+  color: var(--navy);
+}
+
+.pager button.on {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+} */
+
+/* Empty State */
+
+/* .empty {
+  text-align: center;
+  background: #fff;
+  border: 1px dashed #cbd5df;
+  border-radius: 12px;
+  padding: 65px 24px;
+  margin-top: 24px;
+}
+
+.empty h3 {
+  color: var(--navy);
+  font-family: var(--heading, "Playfair Display", serif);
+  font-size: 1.5rem;
+  margin: 12px 0 8px;
+}
+
+.empty p {
+  color: var(--slate);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  max-width: 440px;
+  margin: 0 auto 22px;
+}
+
+/* Responsive Layout */
+
+/* @media (max-width: 800px) {
+  .ev-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 520px) {
+  .tabs {
+    gap: 22px;
+    padding: 0 17px;
+  }
+
+  .filters {
+    padding: 18px;
+  }
+
+  .filters input,
+  .filters select {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  .ev-card {
+    padding: 20px;
+  }
+
+  .pager {
+    padding: 16px;
+    flex-wrap: wrap;
+  }
+
+  .empty {
+    padding: 45px 18px;
+  }
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   G6 EVENTS — MODERN PRESTIGE
+========================================= */
+
+.content {
+  background: #dcebface;
+}
+
+/* Page heading */
+
+.page-head {
+  margin-bottom: 30px;
+}
+
+.page-head h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.2rem;
+  color: #17143d;
+}
+
+.page-head p {
+  color: #77738f;
+  margin-top: 8px;
+}
+
+/* Book event button */
+
+.page-head .btn-gold {
+  background: linear-gradient(135deg, #e7bd42, #c58c16);
+  color: #17143d;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(197, 140, 22, 0.25);
+  transition: 0.25s ease;
+}
+
+.page-head .btn-gold:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(197, 140, 22, 0.35);
+}
+
+/* Tabs panel */
+
+.content > .panel:first-of-type {
+  background: #fff;
+  border: 1px solid #e9e4f5;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(45, 30, 91, 0.07);
+  overflow: hidden;
+}
+
+.tabs {
+  display: flex;
+  gap: 32px;
+  padding: 0 28px;
+  border-bottom: 1px solid #eeeaf6;
+  overflow-x: auto;
+}
+
+.tab {
+  background: none;
+  border: 0;
+  padding: 22px 0 18px;
+  font: 500 0.9rem var(--sans);
+  color: #85809e;
+  cursor: pointer;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+  transition: 0.2s ease;
+}
+
+.tab:hover {
+  color: #6235a5;
+}
+
+.tab.on {
+  color: #51258b;
+  font-weight: 700;
+  border-color: #d4a72c;
+}
+
+.tab span {
+  background: #eee8fa;
+  color: #6235a5;
+  padding: 4px 9px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  margin-left: 6px;
+}
+
+/* Filters */
+
+.filters {
+  display: flex;
+  gap: 14px;
+  padding: 23px 28px;
+  flex-wrap: wrap;
+  background: #fff;
+}
+
+.filters input,
+.filters select {
+  min-height: 47px;
+  border: 1px solid #e4dfef;
+  border-radius: 8px;
+  background: #faf9fd;
+  color: #282344;
+  font: 400 0.88rem var(--sans);
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.filters input {
+  flex: 1;
+  min-width: 220px;
+  padding: 0 15px;
+}
+
+.filters select {
+  width: 190px;
+  padding: 0 13px;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: #8052c8;
+  box-shadow: 0 0 0 3px rgba(128, 82, 200, 0.12);
+  background: #fff;
+}
+
+/* Event grid */
+
+.ev-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  margin: 28px 0;
+}
+
+/* Event cards */
+
+.ev-card {
+  position: relative;
+  background: linear-gradient(145deg, #fff 55%, #f5f0ff);
+  border: 1px solid #e7def5;
+  border-radius: 14px;
+  padding: 27px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  box-shadow: 0 7px 22px rgba(45, 30, 91, 0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ev-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, #392064, #8554c7, #d5aa36);
+}
+
+.ev-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(70, 39, 119, 0.13);
+}
+
+.ev-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 23px;
+}
+
+.ref {
+  display: inline-block;
+  background: #eee8fa;
+  color: #6235a5;
+  padding: 7px 11px;
+  border-radius: 6px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  overflow-wrap: anywhere;
+}
+
+.ev-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #211743;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.meta {
+  color: #77718d;
+  font-size: 0.85rem;
+  line-height: 1.9;
+  padding-bottom: 19px;
+  border-bottom: 1px solid #e9e3f3;
+}
+
+.level {
+  margin: 21px 0 22px;
+  flex: 1;
+}
+
+.level small {
+  display: block;
+  color: #a77a12;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+/* Pagination */
+
+#pager-box {
+  background: #fff;
+  border: 1px solid #e7def5;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(45, 30, 91, 0.05);
+}
+
+.pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 24px;
+  font-size: 0.82rem;
+  color: #77718d;
+}
+
+.pager div {
+  display: flex;
+  gap: 8px;
+}
+
+.pager button {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #e4dfef;
+  border-radius: 7px;
+  background: #fff;
+  color: #51258b;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.pager button:hover {
+  border-color: #8052c8;
+  background: #f3edfc;
+}
+
+.pager button.on {
+  background: linear-gradient(135deg, #392064, #7041a9);
+  color: #fff;
+  border-color: #392064;
+}
+
+/* Empty state */
+
+.empty {
+  text-align: center;
+  background: linear-gradient(135deg, #fff, #f1eafb);
+  border: 1px dashed #b9a5da;
+  border-radius: 15px;
+  padding: 70px 25px;
+  margin-top: 26px;
+}
+
+.empty h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.7rem;
+  color: #392064;
+  margin: 12px 0 10px;
+}
+
+.empty p {
+  color: #77718d;
+  font-size: 0.9rem;
+  line-height: 1.8;
+  max-width: 450px;
+  margin: 0 auto 25px;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+  .ev-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 520px) {
+  .page-head h1 {
+    font-size: 1.8rem;
+  }
+
+  .tabs {
+    gap: 22px;
+    padding: 0 17px;
+  }
+
+  .filters {
+    padding: 18px;
+  }
+
+  .filters input,
+  .filters select {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  .ev-card {
+    padding: 22px;
+  }
+
+  .pager {
+    padding: 16px;
+    flex-wrap: wrap;
+  }
+
+  .empty {
+    padding: 48px 18px;
+  }
+}
+

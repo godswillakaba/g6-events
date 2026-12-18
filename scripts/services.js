@@ -40,6 +40,7 @@ export async function initializeServices() {
             `;
 
             serviceContainer.appendChild(card);
+            console.log(service.image);
         });
 
         // DISPLAY PACKAGES

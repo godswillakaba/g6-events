@@ -286,6 +286,10 @@ body.portal {
   font-size: 0.9rem;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
+
+.ico i {
+  font-size: 22px;
+}
 @media (max-width: 1000px) {
   .stats {
     grid-template-columns: 1fr 1fr;

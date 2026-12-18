@@ -1,4 +1,4 @@
-/* Login page only */
+ /* Login page only */
 body.login {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -6,9 +6,9 @@ body.login {
 }
 .login-art {
   background:
-    linear-gradient(rgba(16, 42, 67, 0.84), rgba(16, 42, 67, 0.92)),
-    url(../images/login.jpg) center/cover,
-    #183b56;
+    linear-gradient(rgba(16, 42, 67, 0.347), rgba(16, 42, 67, 0.562)),
+    url(../images/g6hero.webp) center/cover,
+    #183b5600; 
   color: #fff;
   padding: 56px 64px;
   display: flex;
@@ -145,4 +145,4 @@ body.login {
   .login-side {
     padding: 24px;
   }
-}
+} 

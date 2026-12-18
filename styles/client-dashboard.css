@@ -146,6 +146,89 @@
   color: var(--slate);
   font-size: 0.72rem;
 }
+
+.empty-message {
+  color: var(--slate);
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 0.9rem;
+}
+
+.outstanding-stat {
+  background: #fff1f0;
+  border: 1px solid #f2c7c4;
+  border-radius: 12px;
+}
+
+.outstanding-stat strong {
+  color: #b42318;
+}
+
+.outstanding-stat .sq {
+  background: #fce1df;
+  color: #b42318;
+}
+
+
+.event-balance {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 7px 12px;
+  background: #fff1f0;
+  color: #b42318;
+  border: 1px solid #f2c7c4;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.event-balance.paid {
+  background: #e6f6ed;
+  color: #18794e;
+  border-color: #b7e4c7;
+}
+
+.payment-activity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid #e8edf2;
+}
+
+.payment-activity:last-child {
+  border-bottom: none;
+}
+
+.payment-activity div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.payment-activity div strong {
+  color: var(--navy);
+  font-size: 0.9rem;
+}
+
+.payment-activity small {
+  color: var(--slate);
+  font-size: 0.78rem;
+}
+
+.payment-activity .amount-paid {
+  color: #18794e;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.stat .sq i {
+  font-size: 24px;
+  line-height: 1;
+}
+
+
 @media (max-width: 1000px) {
   .two-col {
     grid-template-columns: 1fr;

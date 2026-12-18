@@ -6,7 +6,7 @@
 const AUTH_PAGE = "login.html"; // where Book Now sends visitors
 
 const SERVICES = [
-  { id: "wedding", name: "Wedding Planning", price: 15000, img: "images/wedding.jpg", bg: "#c9a24a,#5a4320",
+  { id: "wedding", name: "Wedding Planning", price: 15000, img: "images/g6hero.webp", bg: "#c9a24a,#5a4320",
     desc: "Elegant ceremonies and breathtaking receptions designed for your unique love story.",
     items: ["Venue styling & setup", "Floral design & aesthetics", "Guest coordination", "Timeline management"] },
   { id: "corporate", name: "Corporate Events", price: 12000, img: "images/corporate.jpg", bg: "#1b6f8a,#2a1a4d",

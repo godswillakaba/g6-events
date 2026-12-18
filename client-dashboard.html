@@ -8,6 +8,8 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
       rel="stylesheet"
     />
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <link rel="stylesheet" href="styles/base.css" />
     <link rel="stylesheet" href="styles/portal.css" />
     <link rel="stylesheet" href="styles/client-dashboard.css" />
@@ -22,8 +24,9 @@
           <h1 id="welcome-title"></h1>
           <p id="welcome-text"></p>
           <div class="btns">
-            <a class="btn btn-gold" href="book-event.html">Book an event</a
-            ><a class="btn btn-light" href="quotations.html">View quotations</a>
+            <a class="btn btn-gold" href="book-event.html">Book an event</a>
+            <a class="btn btn-light" href="quotations.html">View quotations</a>
+            <a class="btn btn-light" href="payments.html">Payments</a>
           </div>
         </section>
         <section class="stats" id="stats"></section>
@@ -43,7 +46,7 @@
             <div id="quote-list"></div>
           </section>
         </div>
-        <div class="two-col">
+        <!-- <div class="two-col">
           <section class="panel">
             <div class="panel-head"><h2>Recent booking activity</h2></div>
             <div class="timeline" id="activity"></div>
@@ -52,7 +55,15 @@
             <div class="panel-head"><h2>Recent payments</h2></div>
             <div id="payments"></div>
           </section>
-        </div>
+        </div> -->
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Recent Payments</h2>
+            <a class="view-all" href="payments.html">View all</a>
+          </div>
+          <div id="payments"></div>
+        </section>
       </main>
       <p class="portal-foot">
         © 2025 G6 Events Management. Your luxury event partner.

@@ -6,7 +6,7 @@
             "name": "Wedding Planning",
             "description": "Beautifully planned weddings designed to create unforgettable memories. We coordinate every detail to ensure your special day runs smoothly.",
             "startingPrice": 8000,
-            "image": "images/wedding.webp",
+            "image": "images/g6hero.webp",
             "includes": [
                 "Wedding venue decoration",
                 "Event planning and coordination",
@@ -20,7 +20,7 @@
             "name": "Corporate Events",
             "description": "Professional event management for conferences, seminars, business meetings, product launches and corporate celebrations.",
             "startingPrice": 6000,
-            "image": "images/corporate.webp",
+            "image": "images/g6hero.webp",
             "includes": [
                 "Venue arrangement",
                 "Stage and seating setup",
@@ -34,7 +34,7 @@
             "name": "Birthday Celebrations",
             "description": "Creative and exciting birthday celebrations tailored to your personality, preferences and budget.",
             "startingPrice": 3500,
-            "image": "images/birthday.webp",
+            "image": "images/g6hero.webp",
             "includes": [
                 "Birthday decorations",
                 "Cake table arrangement",
@@ -48,7 +48,7 @@
             "name": "Concerts & Entertainment",
             "description": "Well-organized entertainment experiences with professional coordination, engaging setups and smooth event execution.",
             "startingPrice": 12000,
-            "image": "images/concert.webp",
+            "image": "images/g6hero.webp",
             "includes": [
                 "Stage arrangement",
                 "Sound and lighting coordination",
@@ -62,7 +62,7 @@
             "name": "Private Parties",
             "description": "Personalized celebrations for anniversaries, engagement parties, family gatherings and other special occasions.",
             "startingPrice": 4000,
-            "image": "images/private-party.webp",
+            "image": "images/g6hero.webp",
             "includes": [
                 "Venue decoration",
                 "Seating arrangement",
@@ -76,7 +76,7 @@
             "name": "Graduation Ceremonies",
             "description": "Celebrate academic achievements with beautifully organized graduation parties and ceremonies.",
             "startingPrice": 4500,
-            "image": "images/graduation.webp",
+            "image": "images/g6hero.webp",
             "includes": [
                 "Venue decoration",
                 "Stage and backdrop setup",
@@ -92,7 +92,7 @@
             "name": "Silver Package",
             "description": "An affordable option covering the essential arrangements for a beautiful and well-organized event.",
             "price": 5000,
-            "image": "images/silver-package.webp",
+            "image": "images/g6hero.webp",
             "includes": [
                 "Basic venue decoration",
                 "Guest seating arrangement",
@@ -105,7 +105,7 @@
             "name": "Gold Package",
             "description": "A premium event experience combining elegant decorations, enhanced coordination and additional services.",
             "price": 10000,
-            "image": "images/gold-package.webp",
+            "image": "images/g6hero.webp",
             "includes": [
                 "Premium venue decoration",
                 "Professional event coordination",
@@ -120,7 +120,7 @@
             "name": "Platinum Package",
             "description": "Our exclusive package offering a luxury event experience with detailed planning and personalized attention.",
             "price": 18000,
-            "image": "images/platinum-package.webp",
+            "image": "images/g6hero.webp",
             "includes": [
                 "Luxury venue decoration",
                 "Full event planning and coordination",

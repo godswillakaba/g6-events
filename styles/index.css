@@ -1,11 +1,11 @@
 /* Home page only */
 .hero {
-  min-height: 560px;
+  max-height: 420px;
   display: grid;
   place-items: center;
   text-align: center;
   color: #fff;
-  padding: 80px 0;
+  padding: 60px 0;
   background:
     linear-gradient(rgba(16, 42, 67, 0.78), rgba(16, 42, 67, 0.88)),
     url(../images/hero.jpg) center/cover,
@@ -37,10 +37,10 @@
   height: 420px;
   border-radius: 6px;
   box-shadow: 0 18px 40px rgba(16, 42, 67, 0.2);
-  outline: 3px solid var(--gold);
+  /* outline: 3px solid var(--gold); */
   outline-offset: 12px;
   background:
-    url(../images/about.jpg) center/cover,
+    url(../images/party.webp) center/cover,
     linear-gradient(160deg, #8a6d3b, #2b1d12);
 }
 .about h2 {
