@@ -1,0 +1,135 @@
+/* Load AFTER base.css and index.css. Adjust the 3 colors to match your brand. */
+body[data-page="index.html"] {
+  --g6-navy: #0f1f3d;
+  --g6-gold: #c9a227;
+  --g6-ivory: #f7f4ee;
+}
+
+/* ---------- Hero with picture ---------- */
+body[data-page="index.html"] .hero {
+  position: relative;
+  min-height: min(88vh, 760px);
+  display: flex;
+  align-items: center;
+  color: #fff;
+  background-color: var(--g6-navy);
+  background-image:
+    linear-gradient(100deg, rgba(10, 20, 40, 0.92) 0%, rgba(10, 20, 40, 0.7) 45%, rgba(10, 20, 40, 0.25) 100%),
+    url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0 100px;
+}
+body[data-page="index.html"] .hero .container {
+  position: relative;
+  max-width: 1120px;
+}
+body[data-page="index.html"] .hero h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(2.4rem, 6vw, 4.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  max-width: 12em;
+  margin: 0;
+  color: #fff;
+}
+body[data-page="index.html"] .hero .rule {
+  width: 72px;
+  height: 3px;
+  background: var(--g6-gold);
+  margin: 28px 0;
+}
+body[data-page="index.html"] .hero p {
+  max-width: 34em;
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.88);
+  margin: 0 0 36px;
+}
+body[data-page="index.html"] .hero .btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+body[data-page="index.html"] .hero .btn-light {
+  background: transparent;
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
+}
+body[data-page="index.html"] .hero .btn-light:hover {
+  background: #fff;
+  color: var(--g6-navy);
+}
+
+/* ---------- About image: framed, with depth ---------- */
+body[data-page="index.html"] .about {
+  align-items: center;
+  gap: clamp(32px, 6vw, 80px);
+}
+body[data-page="index.html"] .about-img {
+  position: relative;
+  min-height: 420px;
+  background-size: cover;
+  background-position: center;
+  background-color: #dcd6c8;
+  border-radius: 4px;
+  box-shadow: 0 24px 50px rgba(15, 31, 61, 0.18);
+}
+body[data-page="index.html"] .about-img::after {
+  content: "";
+  position: absolute;
+  inset: 18px -18px -18px 18px;
+  border: 2px solid var(--g6-gold);
+  border-radius: 4px;
+  z-index: -1;
+}
+
+/* ---------- Section rhythm ---------- */
+body[data-page="index.html"] .section {
+  padding: clamp(64px, 9vw, 112px) 0;
+}
+body[data-page="index.html"] .section.alt {
+  background: var(--g6-ivory);
+}
+body[data-page="index.html"] .section h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  line-height: 1.2;
+  color: var(--g6-navy);
+}
+body[data-page="index.html"] .section.dark {
+  background: var(--g6-navy);
+}
+body[data-page="index.html"] .section.dark h2,
+body[data-page="index.html"] .section.dark h3 {
+  color: #fff;
+}
+body[data-page="index.html"] .section.dark p {
+  color: rgba(255, 255, 255, 0.78);
+}
+body[data-page="index.html"] .why {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 32px;
+}
+body[data-page="index.html"] .why .ring {
+  color: var(--g6-gold);
+  border-color: var(--g6-gold);
+}
+
+@media (max-width: 720px) {
+  body[data-page="index.html"] .hero {
+    min-height: 72vh;
+    padding: 88px 0 72px;
+    background-image:
+      linear-gradient(180deg, rgba(10, 20, 40, 0.88), rgba(10, 20, 40, 0.7)),
+      url("../images/hero.jpg");
+  }
+  body[data-page="index.html"] .about-img {
+    min-height: 280px;
+  }
+  body[data-page="index.html"] .about-img::after {
+    inset: 12px -8px -12px 8px;
+  }
+}
